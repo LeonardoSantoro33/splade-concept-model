@@ -145,14 +145,17 @@ NQ uses the pre-encoded SPLADE vectors tuskanny/sparse-nq-splade-cocondenser.
 `src/09_lce_splade.py` and `src/lce.py` implement Latent Concept Expansion (a training-free expansion with a corpus co-occurrence matrix), the baseline of the SPLARE project.
 They are not part of the results above. They are kept because `src/00_smoke_test.py` imports `src/lce.py` and runs `src/09_lce_splade.py`, and could always be useful in future work.
 
-## Acknowledgements
+## Author and License
+
+Leonardo Santoro, Sapienza University of Rome. Project carried out under academic supervision, using the computing
+facilities of ISTI-CNR.
+
+The code was developed with Claude and reviewed by the author. The research idea, experimental design and analysis of the results are the author's own.
 
 This work builds on SPLADE (Formal et al., SIGIR 2021) and uses the MS MARCO and BEIR datasets.
 
-## License
-
-MIT, see [LICENSE](LICENSE).
-
-## Author
-
-Leonardo Santoro, Sapienza University of Rome. Project carried out under academic supervision, using the computing facilities of ISTI-CNR.
+The code in this repository is released under the MIT License. See [LICENSE](LICENSE) for the full text.
+The license covers the code only. Pretrained models and datasets used by the scripts
+(SPLADE-cocondenser-ensembledistil, MS MARCO, BEIR) are not distributed with this repository and remain subject
+to their own licenses and terms of use. Please check them before reusing models,
+checkpoints or results, especially for commercial purposes.
